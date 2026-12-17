@@ -11,7 +11,9 @@ deadpan router confession to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The router
 does not die at random: it reboots at the exact moment the streaming
 prompt asks the question nobody in the house wants to answer honestly
-after three episodes.
+after three episodes. The validation also pins the line to one
+sentence carrying one quoted question, so the confession cannot drift
+into a paragraph on a later edit.
 
 Run it with:
 

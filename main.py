@@ -44,6 +44,10 @@ def validate(line: str) -> str:
             raise ValueError(f"entry lost its marker: {marker!r}")
     if not line.endswith("honestly."):
         raise ValueError("entry must land on its final punchline word")
+    if line.count(".") != 1 or line.count("?") != 1:
+        raise ValueError("entry must be one sentence carrying one quoted question")
+    if "someone here has to answer" not in line:
+        raise ValueError("entry lost the confession's turn")
     # UTF-8 encodability is part of the gate; prove it here.
     line.encode("utf-8")
     return line
